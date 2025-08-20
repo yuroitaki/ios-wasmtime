@@ -2,7 +2,6 @@
 //  ios_wasmtimeUITestsLaunchTests.swift
 //  ios-wasmtimeUITests
 //
-//  Created by Tau Teng Chong on 19/08/2025.
 //
 
 import XCTest

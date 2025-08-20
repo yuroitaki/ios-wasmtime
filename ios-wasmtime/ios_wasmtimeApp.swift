@@ -2,7 +2,6 @@
 //  ios_wasmtimeApp.swift
 //  ios-wasmtime
 //
-//  Created by Tau Teng Chong on 19/08/2025.
 //
 
 import SwiftUI
@@ -15,3 +14,4 @@ struct ios_wasmtimeApp: App {
         }
     }
 }
+

@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		F0CD4E342E549FBD00618E4E /* wasmtime_plugin_component.wasm in Resources */ = {isa = PBXBuildFile; fileRef = F0CD4E332E549FBD00618E4E /* wasmtime_plugin_component.wasm */; };
+		F0CD4E3F2E54A0AC00618E4E /* wasmtime_host.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0CD4E3C2E54A0AC00618E4E /* wasmtime_host.swift */; };
+		F0CD4E412E54A0E300618E4E /* wasmtime_host.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = F0CD4E402E54A0E300618E4E /* wasmtime_host.xcframework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		F0CD4E0E2E548FC000618E4E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +33,11 @@
 		F0CD4DFD2E548FBF00618E4E /* ios-wasmtime.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ios-wasmtime.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		F0CD4E0D2E548FC000618E4E /* ios-wasmtimeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "ios-wasmtimeTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		F0CD4E172E548FC000618E4E /* ios-wasmtimeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "ios-wasmtimeUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F0CD4E332E549FBD00618E4E /* wasmtime_plugin_component.wasm */ = {isa = PBXFileReference; lastKnownFileType = file; path = wasmtime_plugin_component.wasm; sourceTree = "<group>"; };
+		F0CD4E3B2E54A0AC00618E4E /* module.modulemap */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = module.modulemap; sourceTree = "<group>"; };
+		F0CD4E3C2E54A0AC00618E4E /* wasmtime_host.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = wasmtime_host.swift; sourceTree = "<group>"; };
+		F0CD4E3D2E54A0AC00618E4E /* wasmtime_hostFFI.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = wasmtime_hostFFI.h; sourceTree = "<group>"; };
+		F0CD4E402E54A0E300618E4E /* wasmtime_host.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = wasmtime_host.xcframework; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -52,6 +63,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F0CD4E412E54A0E300618E4E /* wasmtime_host.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -75,10 +87,13 @@
 		F0CD4DF42E548FBF00618E4E = {
 			isa = PBXGroup;
 			children = (
+				F0CD4E402E54A0E300618E4E /* wasmtime_host.xcframework */,
 				F0CD4DFF2E548FBF00618E4E /* ios-wasmtime */,
 				F0CD4E102E548FC000618E4E /* ios-wasmtimeTests */,
 				F0CD4E1A2E548FC000618E4E /* ios-wasmtimeUITests */,
 				F0CD4DFE2E548FBF00618E4E /* Products */,
+				F0CD4E332E549FBD00618E4E /* wasmtime_plugin_component.wasm */,
+				F0CD4E3E2E54A0AC00618E4E /* uniffi */,
 			);
 			sourceTree = "<group>";
 		};
@@ -90,6 +105,16 @@
 				F0CD4E172E548FC000618E4E /* ios-wasmtimeUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		F0CD4E3E2E54A0AC00618E4E /* uniffi */ = {
+			isa = PBXGroup;
+			children = (
+				F0CD4E3B2E54A0AC00618E4E /* module.modulemap */,
+				F0CD4E3C2E54A0AC00618E4E /* wasmtime_host.swift */,
+				F0CD4E3D2E54A0AC00618E4E /* wasmtime_hostFFI.h */,
+			);
+			path = uniffi;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -212,6 +237,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F0CD4E342E549FBD00618E4E /* wasmtime_plugin_component.wasm in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -236,6 +262,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F0CD4E3F2E54A0AC00618E4E /* wasmtime_host.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

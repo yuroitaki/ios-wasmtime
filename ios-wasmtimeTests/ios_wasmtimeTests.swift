@@ -2,7 +2,6 @@
 //  ios_wasmtimeTests.swift
 //  ios-wasmtimeTests
 //
-//  Created by Tau Teng Chong on 19/08/2025.
 //
 
 import Testing
